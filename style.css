@@ -1,0 +1,159 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Miniver&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+     background:#12121286;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+ nav{
+font-family: 'Miniver', sans-serif;
+} 
+nav ul{
+    display:flex;
+    list-style-type: none;
+    background: black;
+    height:50px;
+    color:white;
+    width: 150%;
+   
+}
+nav ul li{
+    padding: 0 12px;
+}
+.brand img{
+  width:40px;    
+  padding: 0 8px;
+}
+.brand {
+    display:flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+#top{
+    margin-top: 18px;
+}
+.container{
+    min-height: 60%vh;
+    background: #202020;
+    color:white;
+    font-family: 'Varela Round', sans-serif;
+    display:flex;
+    margin: 23px auto;
+    width:75%;
+    border-radius: 12px;
+    padding:30px;
+    background-image: url('bg.jpg');
+    background-size: cover;
+     margin-bottom: 2%;
+    
+}
+ /* <!--song plays  --> */
+ .bottom{
+    position:sticky;
+bottom: auto;
+    height: 110px;
+    background-color: black;
+    color:white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ }
+ .icons{
+    margin-top: 14px;
+    padding:2px;
+    font-size: 25px;
+    justify-content: space-between;
+ }
+ .icons i{
+    cursor: pointer;
+ }
+ .icons i:hover{
+    color: #1ed760;
+ }
+ #myProgressBar{
+    width:90%;
+    cursor: pointer;
+    accent-color: #1ed760;
+    margin-bottom: 12px;
+ }
+ /* song ki list items */
+ .songItemcontainer{
+    margin-top: 24px;
+ }
+ .songItem{
+    height:40px;
+    display:flex;
+    background:rgba(255, 255, 255, 0.10);
+    width:90%;
+    color:#ffffff;
+    margin: 15px 0px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+ }
+ .songItem:hover{
+    color: #1ed760;
+ }
+ .songItem img{
+    width:40px;
+    margin:0px 23px;
+    border-radius:34px;
+ }
+ .timestamp{
+    padding:23px;
+ }
+ .timestamp i{
+    cursor: pointer;
+ }
+ .songInfo{
+    position: absolute;
+    left: 10vw;
+    margin-top: 20px;
+    font-family: 'Varela Round', sans-serif;
+ }
+ /* song k img  ko off and on k  */
+  .songInfo img{
+    /* 0 par off and 1 par On */
+    opacity:0;
+    transition: opacity 0.4s ease-in;
+  }
+   /* Responsive Design  786 */
+@media screen and (max-width:286){
+    .brand img{
+        width:20px;
+        padding:1px;
+    }
+    .brand{
+        font-size:-1px;
+    }
+}
+
+/* Samsung Galaxy A55 */ 
+@media screen and (max-width:400px){
+     .icons{
+        margin-left:40px;
+    }
+    .songInfo img{
+        margin-right: 400px;
+    }
+    .container{
+        font-size: 15px;
+        width:300px;
+    }
+    .bottom{
+        width:350px;
+
+    }
+}
+
+
+     
+
+  
+
+
